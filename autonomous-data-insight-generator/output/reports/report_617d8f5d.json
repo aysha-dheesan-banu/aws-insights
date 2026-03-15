@@ -1,0 +1,152 @@
+{
+  "batch_id": "617d8f5d",
+  "generated_at": "2026-03-15T19:28:22.259972+00:00",
+  "user_email": "",
+  "insights": {
+    "summary": {
+      "total_records": 3,
+      "total_revenue": 305000.0,
+      "avg_revenue": 101666.67,
+      "max_revenue": 150000.0,
+      "min_revenue": 65000.0,
+      "total_units": 3,
+      "unique_products": 3,
+      "unique_regions": 1
+    },
+    "top_products": [
+      {
+        "product": "Senior Manager",
+        "revenue": 150000.0,
+        "units": 1
+      },
+      {
+        "product": "Software Engineer",
+        "revenue": 90000.0,
+        "units": 1
+      },
+      {
+        "product": "Data Analyst",
+        "revenue": 65000.0,
+        "units": 1
+      }
+    ],
+    "region_trends": [
+      {
+        "region": "Global",
+        "week": 11,
+        "revenue": 305000.0,
+        "pct_change": 0.0
+      }
+    ],
+    "sales_growth": {
+      "growth_pct": 0.0,
+      "current_month": null,
+      "previous_month": null
+    },
+    "anomaly_detection": {
+      "anomalies": [],
+      "total": 0,
+      "bounds": {
+        "zscore": {
+          "lower": -29386.76,
+          "upper": 232720.09,
+          "threshold": 3.0
+        },
+        "iqr": {
+          "lower": 13750.0,
+          "upper": 183750.0,
+          "multiplier": 1.5
+        },
+        "mean": 101666.67,
+        "std_dev": 43684.47
+      },
+      "method_counts": {
+        "zscore_only": 0,
+        "iqr_only": 0,
+        "both": 0
+      },
+      "by_product": {},
+      "by_region": {},
+      "severity_dist": {}
+    },
+    "anomalies": [],
+    "auto_insights": [
+      {
+        "category": "product",
+        "title": "Top Revenue Product",
+        "sentence": "'Senior Manager' leads with $150,000 revenue and 1 units sold.",
+        "impact_score": 85
+      },
+      {
+        "category": "risk",
+        "title": "High Revenue Concentration",
+        "sentence": "'Senior Manager' accounts for 49.2% of total revenue \u2014 concentration risk.",
+        "impact_score": 70
+      },
+      {
+        "category": "product",
+        "title": "Lowest Performing Product",
+        "sentence": "'Data Analyst' generated $65,000 \u2014 56.7% below the leader.",
+        "impact_score": 40
+      },
+      {
+        "category": "anomaly",
+        "title": "No Anomalies",
+        "sentence": "No revenue anomalies detected in this batch.",
+        "impact_score": 10
+      }
+    ]
+  },
+  "narrative": [
+    "The dataset contains 3 records covering 3 products across 1 regions, with total revenue of $305,000.00.",
+    "'Senior Manager' is the top-performing product with $150,000.00 revenue and 1 units sold.",
+    "No significant revenue anomalies detected in this batch."
+  ],
+  "sample_rows": [
+    {
+      "revenue": 90000,
+      "sale_id": "471b156b",
+      "sale_date": "2026-03-15",
+      "product": "Software Engineer",
+      "category": "Bachelor's",
+      "region": "Global",
+      "units_sold": 1,
+      "unit_price": 90000,
+      "age": 32,
+      "gender": "Male",
+      "years_of_experience": 5,
+      "processed_at": "2026-03-15T19:28:22.225377+00:00",
+      "processing_date": "2026-03-15"
+    },
+    {
+      "revenue": 65000,
+      "sale_id": "6479141f",
+      "sale_date": "2026-03-15",
+      "product": "Data Analyst",
+      "category": "Master's",
+      "region": "Global",
+      "units_sold": 1,
+      "unit_price": 65000,
+      "age": 28,
+      "gender": "Female",
+      "years_of_experience": 3,
+      "processed_at": "2026-03-15T19:28:22.225377+00:00",
+      "processing_date": "2026-03-15"
+    },
+    {
+      "revenue": 150000,
+      "sale_id": "69a6927d",
+      "sale_date": "2026-03-15",
+      "product": "Senior Manager",
+      "category": "PhD",
+      "region": "Global",
+      "units_sold": 1,
+      "unit_price": 150000,
+      "age": 45,
+      "gender": "Male",
+      "years_of_experience": 15,
+      "processed_at": "2026-03-15T19:28:22.225377+00:00",
+      "processing_date": "2026-03-15"
+    }
+  ]
+}
